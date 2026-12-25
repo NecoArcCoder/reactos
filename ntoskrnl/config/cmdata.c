@@ -976,6 +976,20 @@ DATA_SEG("INITDATA") CM_SYSTEM_CONTROL_VECTOR CmControlVector[] =
         NULL
     },
     {
+        L"Session Manager",
+        L"Initial Process",
+        NtInitialUserProcessBuffer,
+        &NtInitialUserProcessBufferLength,
+        &NtInitialUserProcessBufferType
+    },
+    {
+        L"EmbeddedNT\\Executive",
+        L"KernelOnlyConfiguration",
+        &PsEmbeddedNTMask,
+        NULL,
+        NULL
+    },
+    {
         L"CrashControl",
         L"AutoReboot",
         &IopAutoReboot,
